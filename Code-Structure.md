@@ -7,6 +7,7 @@ There is only one rule with this code structure:
 **Files can only be used by their enclosing root folder**  
 (Don't worry, this is explained below!)
 
+```
 /build
 /node_modules
 /public
@@ -21,12 +22,30 @@ There is only one rule with this code structure:
   /components
     /graphs
       Past-To-Future-Graph.js
-      ..
+      ...
     /logos
       Pollen.js
+      ...
   /services
+  ...
   /views
     /measurement
+      Measurement_View.js
+      ...
     /risk
+      Risk_View.js
+      Measurement_Card.js
+      /style
+        Measurement_Card.css
+        ...
+      ...
     /profile
+    ...
+```### 
 
+The overall structure of the application is shown above. If you're familiar with React, you know that all of our code is under the `/src` folder. It contains three main folders:  
+1. `/components`: _contains all components that are common to the application_
+2. `/services`: 
+3. `/views`: 
+
+The 
