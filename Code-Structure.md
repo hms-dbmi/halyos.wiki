@@ -41,11 +41,11 @@ There is only one rule with this code structure:
       ...
     /profile
     ...
-```### 
+```
 
 The overall structure of the application is shown above. If you're familiar with React, you know that all of our code is under the `/src` folder. It contains three main folders:  
-1. `/components`: _contains all components that are common to the application_
-2. `/services`: 
-3. `/views`: 
+1. `/components` : _contains all components that are common to the application_
+2. `/services` : _contains 
+3. `/views` : 
 
 The 
