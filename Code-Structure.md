@@ -69,4 +69,12 @@ We are going to assume that the component was designed extensibly so that whenev
 
 Okay, so we have more than one view that requires a component. Where should it go in the code structure though?
  
-We could think about putting it in the profile view, but **don't**. According to our universal rule above, we need this component in more than one view, so it must be included in the components root folder. 
+We could think about putting it in the profile view, but **don't**. According to our universal rule above, we need this component in more than one view, so it must be included in the _components_ root folder. 
+
+From here, if there exists another folder for social media already, we can place the component in there. If not, it should be created and placed inside. Generally speaking, we always want to further compartmentalize our components after we get inside the _components_ root folder. 
+
+Finally, our social media icon may require a function that finds a patient's location in human-readable form. This function might be useful in many places and can be considered a utility function. Therefore, we should place it in the _services_ folder. 
+
+### Alternative Example
+
+Now, let's say our social media component should be formatted specific to the profile page, so we only want this component in the profile view. Then, we can move our component into the `/views/profile/` folder. 
