@@ -78,3 +78,11 @@ Finally, our social media icon may require a function that finds a patient's loc
 ### Alternative Example
 
 Now, let's say our social media component should be formatted specific to the profile page, so we only want this component in the profile view. Then, we can move our component into the `/views/profile/` folder. 
+
+## Styling
+
+The styling for each component is contained in the most directly enclosing folder. This means that if the styling is constrained to only one component, it should be in the same folder as the component. If this is application-level styling, it should be in the root _src_ folder. 
+
+As long as you keep in mind our universal rule, you'll be fine! 
+
+Let me [(Vimig Socrates)](mailto:vimig.socrates@gmail.com) know if you have any questions/comments on the wiki! 
