@@ -83,6 +83,11 @@ Now, let's say our social media component should be formatted specific to the pr
 
 The styling for each component is contained in the most directly enclosing folder. This means that if the styling is constrained to only one component, it should be in the same folder as the component. If this is application-level styling, it should be in the root _src_ folder. 
 
+### Naming Style Files
+
+When naming a style file, use the name of the enclosing file/folder that it is used in with the addition "-style.js". For instance, if you are adding some styling to the `Test_View.js` file, your style file should be called `Test_View-style.js`. 
+___
+
 As long as you keep in mind our universal rule, you'll be fine! 
 
 Let me [(Vimig Socrates)](mailto:vimig.socrates@gmail.com) know if you have any questions/comments on the wiki! 
