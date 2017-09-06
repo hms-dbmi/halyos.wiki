@@ -1,1 +1,1 @@
-## This page is under construction! 
+To add a risk score you will need to create a file in the RiskCalculators folder. That file must contain a function whose arguments are FHIR resources or bundles of FHIR resources and whose output is the risk score. Other functions may be included as desired. When creating a RiskTile component you can specify the name and time range of the risk. You can also specify the URL.
